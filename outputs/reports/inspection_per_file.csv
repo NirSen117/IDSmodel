@@ -1,0 +1,9 @@
+file_name,file_size_mb,records,features,memory_mb,num_classes,classes
+Friday-WorkingHours-Afternoon-DDos.pcap_ISCX.csv,73.55,225745,79,145.94,2,"DDoS, BENIGN"
+Friday-WorkingHours-Afternoon-PortScan.pcap_ISCX.csv,73.34,286467,79,185.8,2,"BENIGN, PortScan"
+Friday-WorkingHours-Morning.pcap_ISCX.csv,55.62,191033,79,123.7,2,"BENIGN, Bot"
+Monday-WorkingHours.pcap_ISCX.csv,168.73,529918,79,343.15,1,BENIGN
+Thursday-WorkingHours-Afternoon-Infilteration.pcap_ISCX.csv,79.25,288602,79,186.88,2,"BENIGN, Infiltration"
+Thursday-WorkingHours-Morning-WebAttacks.pcap_ISCX.csv,49.61,170366,79,110.39,4,"BENIGN, Web Attack ï¿½ Brute Force, Web Attack ï¿½ XSS, Web Attack ï¿½ Sql Injection"
+Tuesday-WorkingHours.pcap_ISCX.csv,128.82,445909,79,288.81,3,"BENIGN, FTP-Patator, SSH-Patator"
+Wednesday-workingHours.pcap_ISCX.csv,214.74,692703,79,449.16,6,"BENIGN, DoS Hulk, DoS slowloris, DoS Slowhttptest, DoS GoldenEye, Heartbleed"

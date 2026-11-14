@@ -1,0 +1,312 @@
+{
+  "top_k": 25,
+  "top_features": [
+    "Average Packet Size",
+    "Packet Length Mean",
+    "Packet Length Std",
+    "Packet Length Variance",
+    "Subflow Bwd Bytes",
+    "Total Length of Bwd Packets",
+    "Avg Bwd Segment Size",
+    "Bwd Packet Length Mean",
+    "Total Length of Fwd Packets",
+    "Subflow Fwd Bytes",
+    "Init_Win_bytes_backward",
+    "Bwd Packet Length Max",
+    "Max Packet Length",
+    "Fwd Packet Length Max",
+    "Init_Win_bytes_forward",
+    "Fwd IAT Max",
+    "Flow IAT Max",
+    "Fwd Header Length",
+    "Fwd Header Length.1",
+    "Fwd IAT Total",
+    "Flow Duration",
+    "Bwd Packet Length Std",
+    "Fwd IAT Mean",
+    "Bwd Header Length",
+    "Destination Port"
+  ],
+  "all_scores": [
+    {
+      "feature": "Average Packet Size",
+      "mutual_info_score": 0.55276
+    },
+    {
+      "feature": "Packet Length Mean",
+      "mutual_info_score": 0.52595
+    },
+    {
+      "feature": "Packet Length Std",
+      "mutual_info_score": 0.51989
+    },
+    {
+      "feature": "Packet Length Variance",
+      "mutual_info_score": 0.51843
+    },
+    {
+      "feature": "Subflow Bwd Bytes",
+      "mutual_info_score": 0.48968
+    },
+    {
+      "feature": "Total Length of Bwd Packets",
+      "mutual_info_score": 0.48816
+    },
+    {
+      "feature": "Avg Bwd Segment Size",
+      "mutual_info_score": 0.48058
+    },
+    {
+      "feature": "Bwd Packet Length Mean",
+      "mutual_info_score": 0.47907
+    },
+    {
+      "feature": "Total Length of Fwd Packets",
+      "mutual_info_score": 0.46638
+    },
+    {
+      "feature": "Subflow Fwd Bytes",
+      "mutual_info_score": 0.46587
+    },
+    {
+      "feature": "Init_Win_bytes_backward",
+      "mutual_info_score": 0.44914
+    },
+    {
+      "feature": "Bwd Packet Length Max",
+      "mutual_info_score": 0.44697
+    },
+    {
+      "feature": "Max Packet Length",
+      "mutual_info_score": 0.44061
+    },
+    {
+      "feature": "Fwd Packet Length Max",
+      "mutual_info_score": 0.43231
+    },
+    {
+      "feature": "Init_Win_bytes_forward",
+      "mutual_info_score": 0.43151
+    },
+    {
+      "feature": "Fwd IAT Max",
+      "mutual_info_score": 0.40462
+    },
+    {
+      "feature": "Flow IAT Max",
+      "mutual_info_score": 0.39745
+    },
+    {
+      "feature": "Fwd Header Length",
+      "mutual_info_score": 0.39435
+    },
+    {
+      "feature": "Fwd Header Length.1",
+      "mutual_info_score": 0.39314
+    },
+    {
+      "feature": "Fwd IAT Total",
+      "mutual_info_score": 0.38798
+    },
+    {
+      "feature": "Flow Duration",
+      "mutual_info_score": 0.37799
+    },
+    {
+      "feature": "Bwd Packet Length Std",
+      "mutual_info_score": 0.36988
+    },
+    {
+      "feature": "Fwd IAT Mean",
+      "mutual_info_score": 0.36918
+    },
+    {
+      "feature": "Bwd Header Length",
+      "mutual_info_score": 0.36905
+    },
+    {
+      "feature": "Destination Port",
+      "mutual_info_score": 0.36451
+    },
+    {
+      "feature": "Fwd Packet Length Mean",
+      "mutual_info_score": 0.36346
+    },
+    {
+      "feature": "Avg Fwd Segment Size",
+      "mutual_info_score": 0.36223
+    },
+    {
+      "feature": "Flow Bytes/s",
+      "mutual_info_score": 0.36111
+    },
+    {
+      "feature": "Fwd Packets/s",
+      "mutual_info_score": 0.35056
+    },
+    {
+      "feature": "Bwd Packets/s",
+      "mutual_info_score": 0.34848
+    },
+    {
+      "feature": "Flow Packets/s",
+      "mutual_info_score": 0.34154
+    },
+    {
+      "feature": "Flow IAT Mean",
+      "mutual_info_score": 0.3358
+    },
+    {
+      "feature": "Fwd IAT Std",
+      "mutual_info_score": 0.3323
+    },
+    {
+      "feature": "Flow IAT Std",
+      "mutual_info_score": 0.32898
+    },
+    {
+      "feature": "Fwd Packet Length Std",
+      "mutual_info_score": 0.30428
+    },
+    {
+      "feature": "Bwd IAT Max",
+      "mutual_info_score": 0.29424
+    },
+    {
+      "feature": "Bwd IAT Total",
+      "mutual_info_score": 0.27481
+    },
+    {
+      "feature": "Subflow Bwd Packets",
+      "mutual_info_score": 0.25879
+    },
+    {
+      "feature": "Total Backward Packets",
+      "mutual_info_score": 0.25813
+    },
+    {
+      "feature": "Bwd IAT Mean",
+      "mutual_info_score": 0.25667
+    },
+    {
+      "feature": "Total Fwd Packets",
+      "mutual_info_score": 0.24637
+    },
+    {
+      "feature": "Subflow Fwd Packets",
+      "mutual_info_score": 0.24496
+    },
+    {
+      "feature": "Idle Max",
+      "mutual_info_score": 0.22972
+    },
+    {
+      "feature": "Bwd IAT Std",
+      "mutual_info_score": 0.22808
+    },
+    {
+      "feature": "Idle Mean",
+      "mutual_info_score": 0.22643
+    },
+    {
+      "feature": "Idle Min",
+      "mutual_info_score": 0.22346
+    },
+    {
+      "feature": "Active Mean",
+      "mutual_info_score": 0.22005
+    },
+    {
+      "feature": "Active Max",
+      "mutual_info_score": 0.21966
+    },
+    {
+      "feature": "Active Min",
+      "mutual_info_score": 0.2193
+    },
+    {
+      "feature": "Bwd IAT Min",
+      "mutual_info_score": 0.19739
+    },
+    {
+      "feature": "Bwd Packet Length Min",
+      "mutual_info_score": 0.17575
+    },
+    {
+      "feature": "act_data_pkt_fwd",
+      "mutual_info_score": 0.17567
+    },
+    {
+      "feature": "Fwd IAT Min",
+      "mutual_info_score": 0.16728
+    },
+    {
+      "feature": "min_seg_size_forward",
+      "mutual_info_score": 0.15502
+    },
+    {
+      "feature": "Min Packet Length",
+      "mutual_info_score": 0.15132
+    },
+    {
+      "feature": "Fwd Packet Length Min",
+      "mutual_info_score": 0.14784
+    },
+    {
+      "feature": "Flow IAT Min",
+      "mutual_info_score": 0.13664
+    },
+    {
+      "feature": "PSH Flag Count",
+      "mutual_info_score": 0.06504
+    },
+    {
+      "feature": "Down/Up Ratio",
+      "mutual_info_score": 0.05266
+    },
+    {
+      "feature": "FIN Flag Count",
+      "mutual_info_score": 0.04948
+    },
+    {
+      "feature": "Idle Std",
+      "mutual_info_score": 0.04373
+    },
+    {
+      "feature": "ACK Flag Count",
+      "mutual_info_score": 0.03504
+    },
+    {
+      "feature": "URG Flag Count",
+      "mutual_info_score": 0.01973
+    },
+    {
+      "feature": "Active Std",
+      "mutual_info_score": 0.01823
+    },
+    {
+      "feature": "SYN Flag Count",
+      "mutual_info_score": 0.01097
+    },
+    {
+      "feature": "Fwd PSH Flags",
+      "mutual_info_score": 0.01038
+    },
+    {
+      "feature": "Fwd URG Flags",
+      "mutual_info_score": 0.00109
+    },
+    {
+      "feature": "RST Flag Count",
+      "mutual_info_score": 0.00063
+    },
+    {
+      "feature": "CWE Flag Count",
+      "mutual_info_score": 0.00057
+    },
+    {
+      "feature": "ECE Flag Count",
+      "mutual_info_score": 5e-05
+    }
+  ]
+}

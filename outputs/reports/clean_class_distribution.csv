@@ -1,0 +1,16 @@
+class_name,count,percentage
+BENIGN,2072444,82.958
+DoS Hulk,172846,6.9189
+DDoS,128014,5.1243
+PortScan,90694,3.6304
+DoS GoldenEye,10286,0.4117
+FTP-Patator,5931,0.2374
+DoS slowloris,5385,0.2156
+DoS Slowhttptest,5228,0.2093
+SSH-Patator,3219,0.1289
+Bot,1948,0.078
+Web Attack - Brute Force,1470,0.0588
+Web Attack - XSS,652,0.0261
+Infiltration,36,0.0014
+Web Attack - Sql Injection,21,0.0008
+Heartbleed,11,0.0004

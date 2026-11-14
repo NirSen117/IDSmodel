@@ -1,0 +1,50 @@
+{
+  "dataset_name": "CICIDS2017 (Canadian Institute for Cybersecurity Intrusion Detection System 2017)",
+  "source_page": "https://www.unb.ca/cic/datasets/ids-2017.html",
+  "download_url": "https://cicresearch.ca/CICDataset/CIC-IDS-2017/download.php?file=CIC-IDS-2017%2FCSVs%2FMachineLearningCSV.zip",
+  "download_timestamp": "2026-11-12T06:12:27Z",
+  "expected_md5": "4f83860afbf29cac8163854095bf6cf7",
+  "extracted_files_count": 8,
+  "files": [
+    {
+      "filename": "Wednesday-workingHours.pcap_ISCX.csv",
+      "size_bytes": 225166395,
+      "path": "data/raw/Wednesday-workingHours.pcap_ISCX.csv"
+    },
+    {
+      "filename": "Tuesday-WorkingHours.pcap_ISCX.csv",
+      "size_bytes": 135078995,
+      "path": "data/raw/Tuesday-WorkingHours.pcap_ISCX.csv"
+    },
+    {
+      "filename": "Thursday-WorkingHours-Morning-WebAttacks.pcap_ISCX.csv",
+      "size_bytes": 52023263,
+      "path": "data/raw/Thursday-WorkingHours-Morning-WebAttacks.pcap_ISCX.csv"
+    },
+    {
+      "filename": "Thursday-WorkingHours-Afternoon-Infilteration.pcap_ISCX.csv",
+      "size_bytes": 83102436,
+      "path": "data/raw/Thursday-WorkingHours-Afternoon-Infilteration.pcap_ISCX.csv"
+    },
+    {
+      "filename": "Monday-WorkingHours.pcap_ISCX.csv",
+      "size_bytes": 176927918,
+      "path": "data/raw/Monday-WorkingHours.pcap_ISCX.csv"
+    },
+    {
+      "filename": "Friday-WorkingHours-Morning.pcap_ISCX.csv",
+      "size_bytes": 58316725,
+      "path": "data/raw/Friday-WorkingHours-Morning.pcap_ISCX.csv"
+    },
+    {
+      "filename": "Friday-WorkingHours-Afternoon-PortScan.pcap_ISCX.csv",
+      "size_bytes": 76906168,
+      "path": "data/raw/Friday-WorkingHours-Afternoon-PortScan.pcap_ISCX.csv"
+    },
+    {
+      "filename": "Friday-WorkingHours-Afternoon-DDos.pcap_ISCX.csv",
+      "size_bytes": 77123859,
+      "path": "data/raw/Friday-WorkingHours-Afternoon-DDos.pcap_ISCX.csv"
+    }
+  ]
+}
